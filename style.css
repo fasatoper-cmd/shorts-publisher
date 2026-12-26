@@ -1,0 +1,8 @@
+:root { color-scheme: light dark; --bg: #f7f5f0; --text: #1d2433; --link: #0b5c8a; }
+@media (prefers-color-scheme: dark) { :root { --bg: #141a26; --text: #e8e6df; --link: #7cc7ee; } }
+body { margin: 0; background: var(--bg); color: var(--text); font: 1.125rem/1.6 Georgia, "Times New Roman", serif; }
+main { max-width: 38rem; margin: 0 auto; padding: 3rem 1.25rem; }
+h1 { font-size: 2rem; line-height: 1.2; }
+h2 { font-size: 1.25rem; margin-top: 2rem; }
+a { color: var(--link); }
+a:focus-visible { outline: 3px solid var(--link); outline-offset: 3px; }
